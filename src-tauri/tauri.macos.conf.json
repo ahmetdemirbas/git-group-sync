@@ -1,0 +1,13 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "bundle": {
+    "macOS": {
+      "dmg": {
+        "appPosition": { "x": 180, "y": 240 },
+        "applicationFolderPosition": { "x": 480, "y": 240 },
+        "windowSize": { "width": 680, "height": 420 }
+      }
+    },
+    "targets": ["app", "dmg"]
+  }
+}
